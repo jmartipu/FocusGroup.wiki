@@ -1,4 +1,4 @@
-**WIKI**
+**Wiki Focus Group**
 
 * [Home](https://github.com/jmartipu/FocusGroup/wiki)
 * [Integrantes](https://github.com/jmartipu/FocusGroup/wiki/Integrantes)
