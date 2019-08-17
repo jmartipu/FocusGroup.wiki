@@ -1,4 +1,4 @@
-**Wiki Focus Group**
+**WIKI**
 
 * [Home](https://github.com/jmartipu/FocusGroup/wiki)
 * [Integrantes](https://github.com/jmartipu/FocusGroup/wiki/Integrantes)
@@ -7,5 +7,19 @@
 
 * [Estrategia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas)
 * [Explicación general de las aplicaciones](https://github.com/jmartipu/FocusGroup/wiki/GHOST-(Web))
-* [Identificación de las funcionalidades que cree hacen parte del core de las aplicaciones y deben ser probadas]()
+  * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/GHOST-(Web))
+  * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/MyExpenses---(M%C3%B3vil))
+  * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/GHOST-(Web))
+* [Identificación de las funcionalidades que cree hacen parte del core de las aplicaciones y deben ser probadas]
+  * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/GHOST-(Web))
+  * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/MyExpenses---(M%C3%B3vil))
+  * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/GHOST-(Web))
 * [Arquitectura propuesta para el desarrollo de su solución]()
+
+**Bitácora Sprint 2**
+
+**Bitácora Sprint 3**
+
+**Bitácora Sprint 4**
+
+
