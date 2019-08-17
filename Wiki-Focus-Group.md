@@ -1,8 +1,7 @@
 **WIKI**
 
-* [Home]()
-* [Integrantes]()
-* [Fichas persona]()
+* [Home](https://github.com/jmartipu/FocusGroup/wiki)
+* [Integrantes](https://github.com/jmartipu/FocusGroup/wiki/Integrantes)
 
 **Bitácora Sprint 1**
 
