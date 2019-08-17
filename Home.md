@@ -11,9 +11,9 @@
   * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/MyExpenses---(M%C3%B3vil))
   * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/GHOST-(Web))
 * [Identificación de las funcionalidades que cree hacen parte del core de las aplicaciones y deben ser probadas]()
-  * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/GHOST-(Web))
-  * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/MyExpenses---(M%C3%B3vil))
-  * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/GHOST-(Web))
+  * [Ghost ](https://github.com/jmartipu/FocusGroup/wiki/Ghost---Funcionalidades)
+  * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/MyExpenses---Funcionalidades)
+  * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/Calendula-Funcionalidades)
 * [Arquitectura propuesta para el desarrollo de su solución]()
 
 **Bitácora Sprint 2**
