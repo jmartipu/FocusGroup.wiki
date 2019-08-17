@@ -1,4 +1,4 @@
-Sprint 1
+# Sprint 1
 <ul>
 <li>Estrategia de pruebas.</li>
 <li>Explicación general de las aplicaciones.</li>
