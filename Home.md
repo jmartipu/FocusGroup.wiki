@@ -10,7 +10,7 @@
   * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/GHOST-(Web))
   * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/MyExpenses---(M%C3%B3vil))
   * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/GHOST-(Web))
-* [Identificación de las funcionalidades que cree hacen parte del core de las aplicaciones y deben ser probadas]
+* [Identificación de las funcionalidades que cree hacen parte del core de las aplicaciones y deben ser probadas]()
   * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/GHOST-(Web))
   * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/MyExpenses---(M%C3%B3vil))
   * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/GHOST-(Web))
