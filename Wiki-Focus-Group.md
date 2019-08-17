@@ -4,7 +4,7 @@
 * [Integrantes]()
 * [Fichas persona]()
 
-**Marketplace Ekoturism - Entrega final**
+**Bitácora Sprint 1**
 
 * [Funcionalidad](https://github.com/MISO4204-201720/grupo-1/wiki/Funcionalidad)
 * [Variabilidad](https://github.com/MISO4204-201720/grupo-1/wiki/Variabilidad)
