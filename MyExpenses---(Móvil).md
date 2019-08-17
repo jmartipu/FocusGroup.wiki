@@ -1,6 +1,3 @@
-MyExpenses
-==========
-
 *My Expenses* es una aplicación diseñada para monitorear gastos e ingresos. Funciona en sistema operativo Android 4.0 y superior.
  
 Características
