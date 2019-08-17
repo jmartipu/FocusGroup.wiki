@@ -12,7 +12,6 @@
 
 **Bitácora Sprint 2**
 
-*[1]()
 **Bitácora Sprint 3**
 
 *[1]()
