@@ -12,7 +12,7 @@
   * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/CALENDULA---(M%C3%B3vil))
 * [Identificación de las funcionalidades que cree hacen parte del core de las aplicaciones y deben ser probadas]()
 * [Arquitectura propuesta para el desarrollo de su solución]()
-*Bitácora Sprint 1*
+*[Bitácora Sprint 1]( Semana del 10/08 al 17/08)
 
 **Bitácora Sprint 2**
 
