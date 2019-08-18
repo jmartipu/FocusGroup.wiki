@@ -3,7 +3,7 @@
 * [Home](https://github.com/jmartipu/FocusGroup/wiki)
 * [Integrantes](https://github.com/jmartipu/FocusGroup/wiki/Integrantes)
 * [Estrategia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas)
-* [Explicación general de las aplicaciones](https://github.com/jmartipu/FocusGroup/wiki/GHOST-(Web))
+* [Explicación general de las aplicaciones](https://github.com/jmartipu/FocusGroup/wiki/Explicaci%C3%B3n-General-de-las-aplicaciones)
   * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/GHOST-(Web))
   * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/MyExpenses---(M%C3%B3vil))
   * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/CALENDULA---(M%C3%B3vil))
