@@ -16,10 +16,10 @@
   * [Sprint 1 Semana 2](https://github.com/jmartipu/FocusGroup/wiki/Sprint-1-Semana-3)
   * [Sprint 1 Semana 3](https://github.com/jmartipu/FocusGroup/wiki/Sprint-1-Semana-4)
 
-**Bitácora Sprint 2**
+**Sprint 2**
 
-**Bitácora Sprint 3**
+**Sprint 3**
 
-**Bitácora Sprint 4**
+**Sprint 4**
 
 
