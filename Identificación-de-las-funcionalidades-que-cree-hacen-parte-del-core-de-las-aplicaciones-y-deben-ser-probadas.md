@@ -1,0 +1,1 @@
+Las aplicaciones seleccionadas fueron revisadas y de ellas se realizó una lista de las que el equipo considera como las funcionalidades core de las mismas, esto con el propósito de generar una estrategia de pruebas teniendo en cuenta dichas funcionalidades.
