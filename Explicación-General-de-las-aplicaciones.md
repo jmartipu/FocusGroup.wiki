@@ -1,0 +1,1 @@
+Explicación General de las aplicaciones
