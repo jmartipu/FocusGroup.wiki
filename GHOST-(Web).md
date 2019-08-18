@@ -2,7 +2,8 @@
 
 Ghost es una plataforma web open-source, que permite crear blogs personalizados o publicaciones.
 
-se encuentra en [https://github.com/TryGhost/Ghost.git](https://github.com/TryGhost/Ghost.git)
+El código fuente se clona desde [https://github.com/TryGhost/Ghost.git](https://github.com/TryGhost/Ghost.git)
+La url donde se encuentra desplegada la app es [http://3.87.232.214/](http://3.87.232.214/)
 
 ## Características
 * Es completamente open-source.
