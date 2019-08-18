@@ -1,1 +1,3 @@
 Las aplicaciones seleccionadas fueron revisadas y de ellas se realizó una lista de las que el equipo considera como las funcionalidades core de las mismas, esto con el propósito de generar una estrategia de pruebas teniendo en cuenta dichas funcionalidades.
+
+Las características que no se listan de las aplicaciones, no se consideran core ya que la mayoría de las mismas solo se pueden usar con la aplicación de pago (premium) o generan valor agregado a la aplicación sin hacer parte del core (propósito principal) de la aplicación
