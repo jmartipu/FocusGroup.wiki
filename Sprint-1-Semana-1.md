@@ -12,3 +12,4 @@ Fecha | Usuario | Actividad
 17/08/2019 | AD | Pruebas de Aplicación móvil Calendula.
 17/08/2019 | JMG | Pruebas aleatorias en las 3 aplicaciones.
 17/08/2019 | todos | Reunión para compartir hallazgos.
+17/08/2019 | AD | Configuración de Aplicación móvil Calendula.
