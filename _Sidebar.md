@@ -13,6 +13,9 @@
 * [Identificación de las funcionalidades que cree hacen parte del core de las aplicaciones y deben ser probadas]()
 * [Arquitectura propuesta para el desarrollo de su solución]()
 * [Bitácora Sprint 1](https://github.com/jmartipu/FocusGroup/wiki/Sprint-1-Semana-1)
+* [Sprint 1 Semana 1](https://github.com/jmartipu/FocusGroup/wiki/Sprint-1-Semana-2)
+* [Sprint 1 Semana 2](https://github.com/jmartipu/FocusGroup/wiki/Sprint-1-Semana-3)
+* [Sprint 1 Semana 3](https://github.com/jmartipu/FocusGroup/wiki/Sprint-1-Semana-4)
 
 **Bitácora Sprint 2**
 
