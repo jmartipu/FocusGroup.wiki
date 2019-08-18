@@ -9,7 +9,7 @@
   * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/CALENDULA---(M%C3%B3vil))
 * [Identificación de las funcionalidades que cree hacen parte del core de las aplicaciones y deben ser probadas](https://github.com/jmartipu/FocusGroup/wiki/Identificaci%C3%B3n-de-las-funcionalidades-que-cree-hacen-parte-del-core-de-las-aplicaciones-y-deben-ser-probadas)
   * [Ghost]()
-  * [MyExpenses]()
+  * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/MyExpenses---Funcionalidades)
   * [Calendula]()
 * [Arquitectura propuesta para el desarrollo de su solución]()
 
