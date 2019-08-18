@@ -3,7 +3,7 @@
 * [Home](https://github.com/jmartipu/FocusGroup/wiki)
 * [Integrantes](https://github.com/jmartipu/FocusGroup/wiki/Integrantes)
 
-** Sprint 1**
+**Sprint 1**
 
 * [Estrategia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas)
 * [Explicación general de las aplicaciones](https://github.com/jmartipu/FocusGroup/wiki/GHOST-(Web))
