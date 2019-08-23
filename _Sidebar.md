@@ -11,7 +11,11 @@
   * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/GHOST---Funcionalidades)
   * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/MyExpenses---Funcionalidades)
   * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/CALENDULA---Funcionalidades)
-* [Arquitectura propuesta para el desarrollo de su solución]()
+* [Arquitectura de las aplicaciones seleccionadas]()
+  * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_Ghost)
+  * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_MyExpenses)
+  * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_Calendula)
+* [Arquitectura de la solución propuesta]()
 
 **Sprint 1**
 * [Bitácora 1 Semana 1](https://github.com/jmartipu/FocusGroup/wiki/Sprint-1-Semana-1)
