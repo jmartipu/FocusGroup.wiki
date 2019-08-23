@@ -12,7 +12,7 @@
   * [MyExpenses]()
   * [Calendula]()
 * [Arquitectura propuesta para el desarrollo de su solución]()
-  * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura GHOST-(Web))
+  * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_Ghost)
   * [MyExpenses]()
   * [Calendula]()
 
