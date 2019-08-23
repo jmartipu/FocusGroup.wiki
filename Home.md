@@ -12,6 +12,9 @@
   * [MyExpenses]()
   * [Calendula]()
 * [Arquitectura propuesta para el desarrollo de su solución]()
+  * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura GHOST-(Web))
+  * [MyExpenses]()
+  * [Calendula]()
 
 **Sprint 1**
 * [Bitácora 1 Semana 1](https://github.com/jmartipu/FocusGroup/wiki/Sprint-1-Semana-1)
