@@ -1,4 +1,15 @@
-Sprint 1 Semana 2
+Sprint 1 Semana 2 17/08 al 24/08
+
+Fecha | Usuario | Actividad
+------------ | ------------- | -------------
+22/08/2019 | Todos | Análisis y distribución de las actividades.
+22/08/2019 | Todos | Estructuración para definir las arquitecturas de las aplciaciones seleccionadas.
+22/08/2019 | JMG | Estructuración para definir las arquitecturas de las aplciaciones seleccionadas.
+22/08/2019 | JCM | Estructuración para definir las arquitecturas de las aplciaciones seleccionadas.
+22/08/2019 | AD | Estructuración para definir las arquitecturas de las aplciaciones seleccionadas.
+22/08/2019 | JMP | Estructuración para definir las arquitecturas de las aplciaciones seleccionadas.
+
+
 
 En resumen una estrategia de pruebas debe incluir:
 
