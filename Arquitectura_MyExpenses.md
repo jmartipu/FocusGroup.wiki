@@ -2,7 +2,7 @@
 
 ## Diagramas
 ### Tecnologías: 
-Es una aplicación creada bajo Android
+Es una aplicación creada para el sistema operativo Android
 ### Modelo de Datos:
 El manejo de información de la aplicación está compuesto por las siguientes entidades: 
 
