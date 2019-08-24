@@ -17,6 +17,7 @@ Las aplicaciones seleccionadas
 <br>**Hardware:** 4 equipos portátiles.</br>
 <br>**Software:** Máquina virtual de linux Ubuntu, con IDE de pruebas Cypress.</br>
 <br>**Recurso Humano:** 4 ingenieros de pruebas.</br>
+<br>**Tiempo: 30 horas total equipo pruebas**</br>
 
 ## Posibles herramientas a utilizar
 **GHOST (web)**
