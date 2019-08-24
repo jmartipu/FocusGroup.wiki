@@ -7,9 +7,9 @@ Las aplicaciones seleccionadas
 
 1. Arquitecturas de las aplicaciones
 
-  * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_Ghost)
-  * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_MyExpenses)
-  * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_Calendula)
+  * [Ghost]( https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_Ghost )
+  * [MyExpenses]( https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_MyExpenses )
+  * [Calendula]( https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_Calendula )
 
 2. Contexto de ejecución del proceso de pruebas, es decir, presupuesto de pruebas (horas persona y horas máquina), infraestructura disponible, herramientas a usar, dinero disponible para pago de recursos de pruebas tales como crowdsourced/cloud-based testing o granjas de dispositivos.
 
