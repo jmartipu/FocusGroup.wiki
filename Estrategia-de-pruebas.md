@@ -29,7 +29,7 @@ Las aplicaciones seleccionadas
 
 * RERAN 
 * Espresso Test Recorder
-* APIs son Espresso 
+* APIs con Espresso 
 * UIAutomator
 * Appium
 
