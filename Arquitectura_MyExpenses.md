@@ -15,3 +15,6 @@ El manejo de información de la aplicación está compuesto por las siguientes e
 ](https://raw.githubusercontent.com/wiki/jmartipu/FocusGroup/Diagrama_de_ComponentesMyExpenses.jpg)
 
 ### Modelo de Despliegue:
+
+[![https://raw.githubusercontent.com/wiki/jmartipu/FocusGroup/Diagrama_de_DespliegueMyExpenses.jpg](https://raw.githubusercontent.com/wiki/jmartipu/FocusGroup/Diagrama_de_DespliegueMyExpenses.jpg)
+](https://raw.githubusercontent.com/wiki/jmartipu/FocusGroup/Diagrama_de_DespliegueMyExpenses.jpg)
