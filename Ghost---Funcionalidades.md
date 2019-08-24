@@ -18,11 +18,10 @@ Modo Admin:
 
 Modo Contenido:
 
-Crear cuentas
-Crear transacción
-Ingresar Valor
-Ingresar Fecha
-Ingresar categoria
-Ingresar tipo de transacción: ingreso o egreso
-Editar transacción
-Agregar categoria
+* Acceso a página Principal
+* Acceso a página Tag
+* Acceso a página Author
+* Ver un Post
+* Ir a Facebook
+* Ir a Twiter
+* Subscribir a RSS Feedy
