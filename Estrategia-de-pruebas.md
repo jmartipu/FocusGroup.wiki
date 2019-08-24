@@ -11,8 +11,6 @@ Las aplicaciones seleccionadas
   * [MyExpenses]( https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_MyExpenses )
   * [Calendula]( https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_Calendula )
 
-2. Contexto de ejecución del proceso de pruebas, es decir, presupuesto de pruebas (horas persona y horas máquina), infraestructura disponible, herramientas a usar, dinero disponible para pago de recursos de pruebas tales como crowdsourced/cloud-based testing o granjas de dispositivos.
-
 ## Contexto de ejecución del proceso de pruebas
 <br>**Hardware:** 4 equipos portátiles.</br>
 <br>**Software:** Máquina virtual de linux Ubuntu, con IDE de pruebas Cypress.</br>
