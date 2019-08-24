@@ -8,7 +8,7 @@ Fecha | Usuario | Actividad
 22/08/2019 | JCM | Levantamiento de arquitectura de aplicacion MyExpenses.
 22/08/2019 | AD | Levantamiento de arquitectura de aplicacion Calendula.
 22/08/2019 | JMP | Levantamiento de arquitectura de aplicacion Ghost.
-24/08/2019 | JMG | Actualización de la arquitectura y carga en la wiki.
+24/08/2019 | JMP | Actualización de la arquitectura Ghost y carga en la wiki.
 
 
 En resumen una estrategia de pruebas debe incluir:
