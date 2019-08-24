@@ -34,12 +34,13 @@ Las aplicaciones seleccionadas
 * UIAutomator
 * Appium
 
-## Objetivo## 
+## Objetivo
 Realizar pruebas a las principales funcionalidades de las aplicaciones seleccionadas, serán pruebas exploratorias y E2E para detectar defectos.
 
-4. Funcionalidades a probar
+### Funcionalidades a probar
   * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/GHOST---Funcionalidades)
   * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/MyExpenses---Funcionalidades)
   * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/CALENDULA---Funcionalidades)
+
 5. Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia
 Después de la revisión de las tres aplicaciones seleccionadas donde se obtuvieron las arquitecturas de cada una, y sus principales módulos.
