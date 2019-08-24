@@ -5,7 +5,8 @@
 ### Contexto: 
 ### Modelo de Datos:
 
-![https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_DatosGhost.png](https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_DatosGhost.png)
+[![https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_DatosGhost.png](https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_DatosGhost.png)
+](https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_DatosGhost.png)
 
 ### Modelo de Componentes/tiers:
 ### Modelo de Despliegue:
