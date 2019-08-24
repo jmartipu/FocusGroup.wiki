@@ -16,7 +16,7 @@ Modo Admin:
 * Equipo
   * Invitar un miembro de equipo
 
-Modo User:
+Modo Contenido:
 
 Crear cuentas
 Crear transacción
