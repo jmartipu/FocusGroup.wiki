@@ -15,7 +15,7 @@ Las aplicaciones seleccionadas
 
 ## Contexto de ejecución del proceso de pruebas
 <br>**Hardware:** 4 equipos portátiles.</br>
-<br>**Software: ** Máquina virtual de linux Ubuntu, con IDE de pruebas Cypress.</br>
+<br>**Software:** Máquina virtual de linux Ubuntu, con IDE de pruebas Cypress.</br>
 <br>**Recurso Humano:** 4 ingenieros de pruebas.</br>
 
 ## Posibles herramientas a utilizar
@@ -36,6 +36,8 @@ Las aplicaciones seleccionadas
 3. Objetivos del proceso de pruebas. Por ejemplo si el enfoque es en la parte funcional o no funcional; si el enfoque es alcanzar cobertura de código o detectar defectos; si las pruebas son exploratorias o no.
 
 4. Funcionalidades a probar
-
+  * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/GHOST---Funcionalidades)
+  * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/MyExpenses---Funcionalidades)
+  * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/CALENDULA---Funcionalidades)
 5. Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia
 Después de la revisión de las tres aplicaciones seleccionadas donde se obtuvieron las arquitecturas de cada una, y sus principales módulos.
