@@ -17,7 +17,16 @@
 ](https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_DatosGhost.png)
 
 ### Modelo de Componentes/tiers:
+
+[![https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_ComponentesGhost.png](https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_ComponentesGhost.png)
+](https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_ComponentesGhost.png)
+
+
 ### Modelo de Despliegue:
+### Modelo de Integración:
+
+[https://ghost.org/integrations/](https://ghost.org/integrations/)
+
 ### Tipo de pruebas:
 ### Tiempo de dedicación pruebas:
 ### Tiempo de dedicación pruebas:
