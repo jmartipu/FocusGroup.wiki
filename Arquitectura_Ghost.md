@@ -4,7 +4,7 @@
 ### Tecnologías: 
 ### Contexto: 
 ### Modelo de Datos:
-
+![](Diagrama de Datos.png)
 [Diagrama de Datos](https://www.photobox.co.uk/my/photo/full?photo_id=502094105102)
 
 ### Modelo de Componentes/tiers:
