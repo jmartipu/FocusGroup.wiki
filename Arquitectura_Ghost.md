@@ -23,6 +23,10 @@
 
 
 ### Modelo de Despliegue:
+
+[![https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_DespliegueGhost.png](https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_DespliegueGhost.png)
+](https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_DespliegueGhost.png)
+
 ### Modelo de Integración:
 
 [https://ghost.org/integrations/](https://ghost.org/integrations/)
