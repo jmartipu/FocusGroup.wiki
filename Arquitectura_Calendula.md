@@ -10,10 +10,10 @@ Utiliza SQLite del sistema Android para guardar datos del usuario.
 ### Modelo de Datos:
 ### Modelo de Componentes/tiers:
 
-[![https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_ContextoCalendula.png](https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_ContextoCalendula.png)
+[![https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_ComponentesCalendula.png](https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_ComponentesCalendula.png)
 ](https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_ComponentesCalendula.png)
 
 ### Modelo de Despliegue:
 
-[![https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_ContextoCalendula.png](https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_ContextoCalendula.png)
+[![https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_DespliegueCalendula.png](https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_DespliegueCalendula.png)
 ](https://github.com/jmartipu/FocusGroup/wiki/Diagrama_de_DespliegueCalendula.png)
