@@ -1,11 +1,11 @@
-
+# Arquitectura_Ghost
 
 ## Diagramas
 ### Tecnologías: 
 ### Contexto: 
 ### Modelo de Datos:
 
- ![Diagrama de Datos](https://www.photobox.co.uk/my/photo/full?photo_id=502094105102)# Arquitectura_Ghost
+ ![Diagrama de Datos](https://www.photobox.co.uk/my/photo/full?photo_id=502094105102)
 
 ### Modelo de Componentes/tiers:
 ### Modelo de Despliegue:
