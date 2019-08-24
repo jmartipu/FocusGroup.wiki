@@ -31,6 +31,3 @@
 
 [https://ghost.org/integrations/](https://ghost.org/integrations/)
 
-### Tipo de pruebas:
-### Tiempo de dedicación pruebas:
-### Tiempo de dedicación pruebas:
