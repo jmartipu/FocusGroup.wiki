@@ -34,7 +34,7 @@ Las aplicaciones seleccionadas
 * UIAutomator
 * Appium
 
-3. Objetivos del proceso de pruebas. Por ejemplo si el enfoque es en la parte funcional o no funcional; si el enfoque es alcanzar cobertura de código o detectar defectos; si las pruebas son exploratorias o no.
+3. Objetivo: Realizar pruebas a las principales funcionalidades de las aplicaciones seleccionadas, serán pruebas exploratorias y E2E para detectar defectos.
 
 4. Funcionalidades a probar
   * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/GHOST---Funcionalidades)
