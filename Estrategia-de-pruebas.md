@@ -34,7 +34,8 @@ Las aplicaciones seleccionadas
 * UIAutomator
 * Appium
 
-3. Objetivo: Realizar pruebas a las principales funcionalidades de las aplicaciones seleccionadas, serán pruebas exploratorias y E2E para detectar defectos.
+## Objetivo## 
+Realizar pruebas a las principales funcionalidades de las aplicaciones seleccionadas, serán pruebas exploratorias y E2E para detectar defectos.
 
 4. Funcionalidades a probar
   * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/GHOST---Funcionalidades)
