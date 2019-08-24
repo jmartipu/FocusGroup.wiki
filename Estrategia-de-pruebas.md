@@ -25,7 +25,7 @@ Recurso Humano: 4 ingenieros de pruebas.
 * Protractor
 * CasperJS
 
-**Calendula y Myexpenses**
+**Calendula y Myexpenses (Móviles)**
 
 * RERAN 
 * Espresso Test Recorder
