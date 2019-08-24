@@ -14,9 +14,9 @@ Las aplicaciones seleccionadas
 2. Contexto de ejecución del proceso de pruebas, es decir, presupuesto de pruebas (horas persona y horas máquina), infraestructura disponible, herramientas a usar, dinero disponible para pago de recursos de pruebas tales como crowdsourced/cloud-based testing o granjas de dispositivos.
 
 ## Contexto de ejecución del proceso de pruebas
-<br>Hardware: 4 equipos portátiles.</br>
-<br>Software: Máquina virtual de linux Ubuntu, con IDE de pruebas Cypress.</br>
-<br>Recurso Humano: 4 ingenieros de pruebas.</br>
+<br>**Hardware:** 4 equipos portátiles.</br>
+<br>**Software: ** Máquina virtual de linux Ubuntu, con IDE de pruebas Cypress.</br>
+<br>**Recurso Humano:** 4 ingenieros de pruebas.</br>
 
 ## Posibles herramientas a utilizar
 **GHOST (web)**
