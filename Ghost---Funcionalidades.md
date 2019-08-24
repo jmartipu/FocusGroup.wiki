@@ -19,8 +19,8 @@ Modo Admin:
 Modo Contenido:
 
 * Acceso a página Principal
-* Acceso a página Tag
-* Acceso a página Author
+* Ver Posts por Tags
+* Ver posts por Author
 * Ver un Post
 * Ir a Facebook
 * Ir a Twiter
