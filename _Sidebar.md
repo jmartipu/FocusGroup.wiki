@@ -2,7 +2,6 @@
 
 * [Home](https://github.com/jmartipu/FocusGroup/wiki)
 * [Integrantes](https://github.com/jmartipu/FocusGroup/wiki/Integrantes)
-* [Estrategia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas)
 * [Explicación general de las aplicaciones](https://github.com/jmartipu/FocusGroup/wiki/Explicaci%C3%B3n-General-de-las-aplicaciones)
   * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/GHOST-(Web))
   * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/MyExpenses---(M%C3%B3vil))
@@ -19,6 +18,7 @@
   * [Contexto](https://github.com/jmartipu/FocusGroup/wiki/Contexto)
   * [Componentes](https://github.com/jmartipu/FocusGroup/wiki/Componentes)
   * [Despliegue](https://github.com/jmartipu/FocusGroup/wiki/Despliegue)
+* [Estrategia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas)
 
 **Sprint 1**
 * [Bitácora 1 Semana 1](https://github.com/jmartipu/FocusGroup/wiki/Sprint-1-Semana-1)
