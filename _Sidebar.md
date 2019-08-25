@@ -2,7 +2,6 @@
 
 * [Home](https://github.com/jmartipu/FocusGroup/wiki)
 * [Integrantes](https://github.com/jmartipu/FocusGroup/wiki/Integrantes)
-* [Estrategia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas)
 * [Explicación general de las aplicaciones](https://github.com/jmartipu/FocusGroup/wiki/Explicaci%C3%B3n-General-de-las-aplicaciones)
   * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/GHOST-(Web))
   * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/MyExpenses---(M%C3%B3vil))
@@ -11,12 +10,15 @@
   * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/GHOST---Funcionalidades)
   * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/MyExpenses---Funcionalidades)
   * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/CALENDULA---Funcionalidades)
-* [Arquitectura de las aplicaciones seleccionadas]()
+* [Arquitectura de las aplicaciones seleccionadas](Arquitectura_Aplicaciones)
   * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_Ghost)
   * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_MyExpenses)
   * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_Calendula)
-* [Arquitectura de la solución propuesta]()
+* [Estrategia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas)
+* [Arquitectura de la solución propuesta](Arquitectura-de-la-Solución)
   * [Contexto](https://github.com/jmartipu/FocusGroup/wiki/Contexto)
+  * [Componentes](https://github.com/jmartipu/FocusGroup/wiki/Componentes)
+  * [Despliegue](https://github.com/jmartipu/FocusGroup/wiki/Despliegue)
 
 **Sprint 1**
 * [Bitácora 1 Semana 1](https://github.com/jmartipu/FocusGroup/wiki/Sprint-1-Semana-1)

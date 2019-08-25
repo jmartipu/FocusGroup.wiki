@@ -11,8 +11,6 @@ Las aplicaciones seleccionadas
   * [MyExpenses]( https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_MyExpenses )
   * [Calendula]( https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_Calendula )
 
-2. Contexto de ejecución del proceso de pruebas, es decir, presupuesto de pruebas (horas persona y horas máquina), infraestructura disponible, herramientas a usar, dinero disponible para pago de recursos de pruebas tales como crowdsourced/cloud-based testing o granjas de dispositivos.
-
 ## Contexto de ejecución del proceso de pruebas
 <br>**Hardware:** 4 equipos portátiles.</br>
 <br>**Software:** Máquina virtual de linux Ubuntu, con IDE de pruebas Cypress.</br>
@@ -42,5 +40,7 @@ Realizar pruebas a las principales funcionalidades de las aplicaciones seleccion
   * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/MyExpenses---Funcionalidades)
   * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/CALENDULA---Funcionalidades)
 
-5. Tipos y niveles de pruebas a realizar, de acuerdo con los elementos anteriores descritos en la estrategia
-Después de la revisión de las tres aplicaciones seleccionadas donde se obtuvieron las arquitecturas de cada una, y sus principales módulos.
+## Niveles y tipos de pruebas:
+- **N1:** Pruebas manuales de instalación y despliegue, por cada una de las personas del equipo de pruebas.
+- **N2:** Pruebas de aceptación se iniciará con pruebas exploratorias manuales, y estarán a cargo de cada uno de los integrantes del equipo de pruebas con un navegador de internet diferente y sobre diferentes dispositivos móviles cada uno con sistema operativo Android.
+- **N3:** Pruebas de aceptación luego de instalar el ambiente, por medio de pruebas end-to-end automáticas en las herramientas *cypress* para _ghost_ y otra herramienta (aún por definir) para MyExpenses y Calendula.
