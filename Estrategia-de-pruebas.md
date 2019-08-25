@@ -41,6 +41,6 @@ Realizar pruebas a las principales funcionalidades de las aplicaciones seleccion
   * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/CALENDULA---Funcionalidades)
 
 ## Niveles y tipos de pruebas:
-- **N1:** Pruebas manuales de instalación y despliegue, por cada uno de las personas del equipo de pruebas.
-- **N2:** Pruebas de aceptación luego de instalar el ambiente por medio de pruebas exploratorias manuales, a cargo de cada uno de los integrantes del equipo de pruebas con un navegador de internet diferente y sobre diferentes dispositivos móviles cada uno con sistema operativo Android.
+- **N1:** Pruebas manuales de instalación y despliegue, por cada una de las personas del equipo de pruebas.
+- **N2:** Pruebas de aceptación se iniciará con pruebas exploratorias manuales, y estarán a cargo de cada uno de los integrantes del equipo de pruebas con un navegador de internet diferente y sobre diferentes dispositivos móviles cada uno con sistema operativo Android.
 - **N3:** Pruebas de aceptación luego de instalar el ambiente, por medio de pruebas end-to-end automáticas en las herramientas *cypress* para _ghost_ y otra herramienta (aún por definir) para MyExpenses y Calendula.
