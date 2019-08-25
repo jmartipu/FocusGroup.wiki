@@ -18,7 +18,6 @@
 * [Arquitectura de la solución propuesta]()
   * [Contexto](https://github.com/jmartipu/FocusGroup/wiki/Contexto)
   * [Componentes](https://github.com/jmartipu/FocusGroup/wiki/Componentes)
-  * [Estratégia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrat%C3%A9gia-de-pruebas)
 
 **Sprint 1**
 * [Bitácora 1 Semana 1](https://github.com/jmartipu/FocusGroup/wiki/Sprint-1-Semana-1)
