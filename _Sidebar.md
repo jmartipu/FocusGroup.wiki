@@ -14,11 +14,11 @@
   * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_Ghost)
   * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_MyExpenses)
   * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_Calendula)
+* [Estrategia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas)
 * [Arquitectura de la solución propuesta](Arquitectura_Solución)
   * [Contexto](https://github.com/jmartipu/FocusGroup/wiki/Contexto)
   * [Componentes](https://github.com/jmartipu/FocusGroup/wiki/Componentes)
   * [Despliegue](https://github.com/jmartipu/FocusGroup/wiki/Despliegue)
-* [Estrategia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas)
 
 **Sprint 1**
 * [Bitácora 1 Semana 1](https://github.com/jmartipu/FocusGroup/wiki/Sprint-1-Semana-1)
