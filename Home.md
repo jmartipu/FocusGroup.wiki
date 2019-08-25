@@ -17,6 +17,8 @@
   * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_Calendula)
 * [Arquitectura de la solución propuesta]()
   * [Contexto](https://github.com/jmartipu/FocusGroup/wiki/Contexto)
+  * [Componentes](https://github.com/jmartipu/FocusGroup/wiki/Componentes)
+  * [Despliegue](https://github.com/jmartipu/FocusGroup/wiki/Despliegue)
 
 **Sprint 1**
 * [Bitácora 1 Semana 1](https://github.com/jmartipu/FocusGroup/wiki/Sprint-1-Semana-1)
