@@ -6,4 +6,4 @@ Fecha | Usuario | Actividad
 30/08/2019 | JMP | Modificación de Arquitectura diagrama de despliegue.
 30/08/2019 | AD | Diagrama de flujo de funcionalidades de la aplicación Calendula.
 Pendiente | JCM - JMG | Diagrama de flujo de funcionalidades de la aplicación MyExpenses.
-Pendiente | JMP | Diagrama de flujo de funcionalidades de la aplicación Ghost.
+31/08/2019 | JMP | Diagrama de flujo de funcionalidades de la aplicación Ghost.
