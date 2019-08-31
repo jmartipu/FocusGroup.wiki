@@ -28,5 +28,4 @@ Modo Contenido:
 
 # Flujo
 
-[![https://github.com/jmartipu/FocusGroup/wiki/FlujoAplicacionWebGhost.pdf](https://github.com/jmartipu/FocusGroup/wiki/FlujoAplicacionWebGhost.pdf)
-](https://github.com/jmartipu/FocusGroup/wiki/FlujoAplicacionWebGhost.pdf)
+[https://github.com/jmartipu/FocusGroup/wiki/FlujoAplicacionWebGhost.pdf](https://github.com/jmartipu/FocusGroup/wiki/FlujoAplicacionWebGhost.pdf)
