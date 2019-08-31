@@ -10,3 +10,7 @@ Entre las funcionalidades que se consideran &quot;core&quot; para la aplicación
 - Agregar / Remover medicamento del usuario
 - Agregar / Remover rutinas del usuario
 - Agregar / Remover horarios especiales de consumo o de descanso de la toma de un medicamento
+
+# Flujo
+[![https://github.com/jmartipu/FocusGroup/wiki/Flujo_Calendula.png](https://github.com/jmartipu/FocusGroup/wiki/Flujo_Calendula.png)
+](https://github.com/jmartipu/FocusGroup/wiki/Flujo_Calendula.png)
