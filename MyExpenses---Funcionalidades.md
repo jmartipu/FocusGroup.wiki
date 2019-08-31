@@ -7,3 +7,6 @@ Entre las funcionalidades que se consideran "core" para la aplicación MyExpense
     * Ingresar tipo de transacción: ingreso o egreso
 * Editar transacción
 * Agregar categoria
+# Flujo
+[![https://github.com/jmartipu/FocusGroup/wiki/Diagrama_flujo_myExpenses.png](https://github.com/jmartipu/FocusGroup/wiki/Diagrama_flujo_myExpenses.png)
+](https://github.com/jmartipu/FocusGroup/wiki/Diagrama_flujo_myExpenses.png)
