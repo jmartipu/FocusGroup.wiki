@@ -1,4 +1,4 @@
-CP_MyExpenses_1 Caso de prueba crear una nueva transacción ingresando o seleccionando todos los campos del formulario**
+** CP_MyExpenses_1** **Caso de prueba crear una nueva transacción ingresando o seleccionando todos los campos del formulario**
 1. Clic en el símbolo mas (+)
 2. Seleccionar la Cuenta
 3. Ingresar valor de Importe
