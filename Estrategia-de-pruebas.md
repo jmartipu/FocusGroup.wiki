@@ -11,7 +11,7 @@ Las aplicaciones seleccionadas
   * [MyExpenses]( https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_MyExpenses )
   * [Calendula]( https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_Calendula )
 
-## Contexto de ejecución del proceso de pruebas
+## Presupuesto del proceso de pruebas
 <br>**Hardware:** 4 equipos portátiles.</br>
 <br>**Software:** Máquina virtual de linux Ubuntu, con IDE de pruebas Cypress.</br>
 <br>**Recurso Humano:** 4 ingenieros de pruebas.</br>
@@ -33,7 +33,7 @@ Las aplicaciones seleccionadas
 * Appium
 
 ## Objetivo
-Realizar pruebas a las principales funcionalidades de las aplicaciones seleccionadas, serán pruebas exploratorias y E2E para detectar defectos.
+Diseñar y desarrollar un sistema que permita ejecutar diferentes tipos de pruebas a las aplicaciones seleccionadas.
 
 ### Funcionalidades a probar
   * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/GHOST---Funcionalidades)
