@@ -1,4 +1,4 @@
-** CP_MyExpenses_1** **Caso de prueba crear una nueva transacción ingresando o seleccionando todos los campos del formulario**
+** ** **Caso de prueba **
 1. Clic en el símbolo mas (+)
 2. Seleccionar la Cuenta
 3. Ingresar valor de Importe
@@ -11,3 +11,12 @@
 10. Ingresar Notas
 11. Seleccionar proyección
 12. Seleccionar icono de chulo
+
+
+| Caso de prueba  | Crear una nueva transacción ingresando o seleccionando todos los campos del formulario|
+| ------------- | ------------- |
+| **Código de la prueba**  | CP_MyExpenses_01  |
+| **Propósito**  | Validar la creación de una nueva transacción ingresando o seleccionando todos los campos del formulario |
+| **Resultados esperados**  | Que aparezca la transacción creada |
+| **Recursos requeridos**  | 1 ingeniero de prueba con máquina virtual|
+
