@@ -19,6 +19,8 @@
   * [Contexto](https://github.com/jmartipu/FocusGroup/wiki/Contexto)
   * [Componentes](https://github.com/jmartipu/FocusGroup/wiki/Componentes)
   * [Despliegue](https://github.com/jmartipu/FocusGroup/wiki/Despliegue)
+* [Casos de pruebas]()
+  * [Casos de pruebas para MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/Casos-de-Prueba-para-MyExpenses)
 
 **Sprint 1**
 * [Bitácora 1 Semana 1](https://github.com/jmartipu/FocusGroup/wiki/Sprint-1-Semana-1)
