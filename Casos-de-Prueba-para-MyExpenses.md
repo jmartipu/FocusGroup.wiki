@@ -4,6 +4,5 @@
 | **Propósito**  | Validar la creación de una nueva transacción ingresando o seleccionando todos los campos del formulario |
 | **Resultados esperados**  | Que aparezca la transacción creada |
 | **Recursos requeridos**  | 1 ingeniero de prueba con máquina virtual|
-|**Pasos**|1. Clic en el símbolo mas (+) 2. Seleccionar la Cuenta 3. Ingresar valor de Importe 4. Seleccionar la Fecha/Hora 5. Ingresar acreedor 6. Seleccionar categoría, sí no hay categoría clic en el simbolo de mas
-7. Ingresar la nueva categoría 8. Seleccionar un icono 9. Hacer clic en aceptar 10. Ingresar Notas 11. Seleccionar proyección 12. Seleccionar icono de chulo|
+|**Pasos**|<br>1. Clic en el símbolo mas (+)<br/>2. Seleccionar la Cuenta <br/>3. Ingresar valor de Importe <br/>4. Seleccionar la Fecha/Hora <br/>5. Ingresar acreedor <br/>6. Seleccionar categoría, sí no hay categoría clic en el simbolo de mas<br/>7. Ingresar la nueva categoría <br/>8. Seleccionar un icono <br/>9. Hacer clic en aceptar <br/>10. Ingresar Notas <br/>11. Seleccionar proyección <br/>12. Seleccionar icono de chulo|
 
