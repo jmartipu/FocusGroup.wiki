@@ -21,6 +21,7 @@
   * [Despliegue](https://github.com/jmartipu/FocusGroup/wiki/Despliegue)
 * [Casos de pruebas]()
   * [Casos de pruebas para MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/Casos-de-Prueba-para-MyExpenses)
+  * [Casos de pruebas para MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/Casos-de-Prueba-para-Calendula)
 
 **Sprint 1**
 * [Bitácora 1 Semana 1](https://github.com/jmartipu/FocusGroup/wiki/Sprint-1-Semana-1)
