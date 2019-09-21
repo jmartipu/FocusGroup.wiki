@@ -33,8 +33,7 @@
 | **Propósito**  | Validar que aparezca el mensaje que confirme la acción de descarta la creación de transacción |
 | **Resultados esperados**  | Mensaje de confirmación de acción de descartar transacción |
 | **Recursos requeridos**  | 1 ingeniero de prueba con máquina virtual|
-|**Pasos**|<br>1. Desde el formulario de creación de transacción  pulsar el símbolo X <br/>2. La aplicación genera mensaje 
- ¿Descartar nueva transacción? con botones sí y no <br/>3. Pulsar botón de sí<br/> 4. La aplicación retorna a la página principal donde se muestran las transacciones de la cuenta.|
+|**Pasos**|<br>1. Desde el formulario de creación de transacción  pulsar el símbolo X <br/>2. La aplicación genera mensaje ¿Descartar nueva transacción? con botones sí y no <br/>3. Pulsar botón de sí<br/> 4. La aplicación retorna a la página principal donde se muestran las transacciones de la cuenta.|
 
 
 
