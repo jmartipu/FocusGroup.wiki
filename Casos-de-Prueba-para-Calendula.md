@@ -37,3 +37,5 @@
 | **Resultados esperados** | Que la contraseña creada sea la correcta |
 | **Recursos requeridos** | 1 ingeniero de prueba con máquina virtual |
 | **Pasos** |<br>1. Saltar el Landing</br><br>2. Abrir el Side Bar</br><br>3. Click en configuración</br><br>4. Click en privacidad</br><br>5. Click en App Lock</br><br>6. Ingresar PIN: 1234</br><br>7. Ingresar PIN: 1234</br><br>8. Ingresar PIN: 1234</br> |
+
+[Repositorio BDD Calendula](https://github.com/dorado89/BDD_Calendula)
