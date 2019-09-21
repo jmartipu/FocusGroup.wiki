@@ -7,4 +7,5 @@ Fecha | Usuario | Actividad
 20/09/2019 | AD | Hice 5 casos de pruebas para Calendula.
 20/09/2019 | AD | Implementé 2 casos de pruebas para Calendula.
 20/09/2019 | AD | Pude al fin correr una de las herramientas de pruebas para Android.
-20/09/2019 | JMP | Implementación de caso de prueba de Ghost a través de cypress
+20/09/2019 | JG | Se crearon 5 casos de pruebas para MyExpenses
+20/09/2019 | JMP | Implementación de casos de prueba de Ghost a través de cypress
