@@ -2,9 +2,6 @@
 
 * [Home](https://github.com/jmartipu/FocusGroup/wiki)
 * [Integrantes](https://github.com/jmartipu/FocusGroup/wiki/Integrantes)
-* [Estrategia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas)
-* [Estrategia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas-Sprint-2)
-* [Estrategia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas-Sprint-3)
 * [Explicación general de las aplicaciones](https://github.com/jmartipu/FocusGroup/wiki/Explicaci%C3%B3n-General-de-las-aplicaciones)
   * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/GHOST-(Web))
   * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/MyExpenses---(M%C3%B3vil))
@@ -17,7 +14,10 @@
   * [Ghost](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_Ghost)
   * [MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_MyExpenses)
   * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_Calendula)
-* [Arquitectura de la solución propuesta](Arquitectura_Solución)
+* [Estrategia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas)
+* [Estrategia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas-Sprint-2)
+* [Estrategia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas-Sprint-3)
+* [Arquitectura de la solución propuesta](Arquitectura-de-la-Solución)
   * [Contexto](https://github.com/jmartipu/FocusGroup/wiki/Contexto)
   * [Componentes](https://github.com/jmartipu/FocusGroup/wiki/Componentes)
   * [Despliegue](https://github.com/jmartipu/FocusGroup/wiki/Despliegue)
@@ -25,7 +25,6 @@
   * [Casos de pruebas para MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/Casos-de-Prueba-para-MyExpenses)
   * [Casos de pruebas para Calendula](https://github.com/jmartipu/FocusGroup/wiki/Casos-de-Prueba-para-Calendula)
   * [Casos de pruebas para Ghost](https://github.com/jmartipu/FocusGroup/wiki/Casos-de-Prueba-para-Ghost)
-
 
 **Sprint 1**
 * [Bitácora 1 Semana 1](https://github.com/jmartipu/FocusGroup/wiki/Sprint-1-Semana-1)
@@ -40,5 +39,3 @@
 **Sprint 3**
 
 **Sprint 4**
-
-
