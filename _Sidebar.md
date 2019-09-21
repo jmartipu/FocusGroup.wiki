@@ -16,7 +16,7 @@
   * [Calendula](https://github.com/jmartipu/FocusGroup/wiki/Arquitectura_Calendula)
 * [Estrategia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas)
 * [Estrategia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas-Sprint-2)
-* [Estrategia de pruebas]()
+* [Estrategia de pruebas](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas-Sprint-3)
 * [Arquitectura de la solución propuesta](Arquitectura-de-la-Solución)
   * [Contexto](https://github.com/jmartipu/FocusGroup/wiki/Contexto)
   * [Componentes](https://github.com/jmartipu/FocusGroup/wiki/Componentes)
