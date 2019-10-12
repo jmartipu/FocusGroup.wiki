@@ -37,6 +37,9 @@
 * [Bitácora 2 Semana 3](https://github.com/jmartipu/FocusGroup/wiki/Sprint-2-Semana-3)
 
 **Sprint 3**
+* [Bitácora 3 Semana 1](https://github.com/jmartipu/FocusGroup/wiki/Sprint-3-Semana-1)
+* [Bitácora 3 Semana 2](https://github.com/jmartipu/FocusGroup/wiki/Sprint-3-Semana-2)
+* [Bitácora 3 Semana 3](https://github.com/jmartipu/FocusGroup/wiki/Sprint-3-Semana-3)
 
 **Sprint 4**
 
