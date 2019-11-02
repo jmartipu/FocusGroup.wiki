@@ -12,3 +12,4 @@ Fecha | Usuario | Actividad
 * https://github.com/jm-gutierrez/CrearSolicitudCronMutode
 * https://github.com/dorado89/CrearSolicitudCronADB
 * https://github.com/dorado89/CrearSolicitudCronCalabash
+* https://github.com/jc-mojicap/CrearSolicitudCronVRT
