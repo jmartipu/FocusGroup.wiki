@@ -17,7 +17,7 @@
 * [Estrategia de pruebas S1](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas)
 * [Estrategia de pruebas S2](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas-Sprint-2)
 * [Estrategia de pruebas S3](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas-Sprint-3)
-* [Estrategia de pruebas S3](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas-Sprint-4)
+* [Estrategia de pruebas S4](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas-Sprint-4)
 * [Arquitectura de la solución propuesta](Arquitectura-de-la-Solución)
   * [Contexto](https://github.com/jmartipu/FocusGroup/wiki/Contexto)
   * [Componentes](https://github.com/jmartipu/FocusGroup/wiki/Componentes)
