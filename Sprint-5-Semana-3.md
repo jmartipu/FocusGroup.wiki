@@ -1,5 +1,8 @@
-Semana 1 del 15/10 al 21/10
+Semana 3 del 18/11 al 23/11
 
-Fecha | Usuario | Actividad
------------- | ------------- | -------------
-18/10/20 19 | AD|Worker del ADB monkey funcionando
+Usuario | Actividad
+------------- | -------------
+AD|Workers para aplicaciones móviles
+JG|Worker de Mutode
+JMP|Ajustar el back de la aplicación por inconveniente con relaciones muchos a muchos
+JM|Ajustar el back de la aplicación por inconveniente con relaciones muchos a muchos
