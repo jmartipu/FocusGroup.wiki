@@ -18,6 +18,8 @@
 * [Estrategia de pruebas S2](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas-Sprint-2)
 * [Estrategia de pruebas S3](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas-Sprint-3)
 * [Estrategia de pruebas S4](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas-Sprint-4)
+* [Estrategia de pruebas S5](https://github.com/jmartipu/FocusGroup/wiki/Estrategia-de-pruebas-Sprint-5)
+
 * [Arquitectura de la solución propuesta](Arquitectura-de-la-Solución)
   * [Contexto](https://github.com/jmartipu/FocusGroup/wiki/Contexto)
   * [Componentes](https://github.com/jmartipu/FocusGroup/wiki/Componentes)
@@ -26,6 +28,7 @@
   * [Casos de pruebas para MyExpenses](https://github.com/jmartipu/FocusGroup/wiki/Casos-de-Prueba-para-MyExpenses)
   * [Casos de pruebas para Calendula](https://github.com/jmartipu/FocusGroup/wiki/Casos-de-Prueba-para-Calendula)
   * [Casos de pruebas para Ghost](https://github.com/jmartipu/FocusGroup/wiki/Casos-de-Prueba-para-Ghost)
+
 
 **Sprint 1**
 * [Bitácora 1 Semana 1](https://github.com/jmartipu/FocusGroup/wiki/Sprint-1-Semana-1)
@@ -46,3 +49,8 @@
 * [Bitácora 4 Semana 1](https://github.com/jmartipu/FocusGroup/wiki/Sprint-4-Semana-1)
 * [Bitácora 4 Semana 2](https://github.com/jmartipu/FocusGroup/wiki/Sprint-4-Semana-2)
 * [Bitácora 4 Semana 3](https://github.com/jmartipu/FocusGroup/wiki/Sprint-4-Semana-3)
+
+**Sprint 5**
+* [Bitácora 5 Semana 1](https://github.com/jmartipu/FocusGroup/wiki/Sprint-4-Semana-1)
+* [Bitácora 5 Semana 2](https://github.com/jmartipu/FocusGroup/wiki/Sprint-4-Semana-2)
+* [Bitácora 5 Semana 3](https://github.com/jmartipu/FocusGroup/wiki/Sprint-4-Semana-3)
