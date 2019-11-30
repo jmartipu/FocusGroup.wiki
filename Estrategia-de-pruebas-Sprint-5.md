@@ -10,8 +10,8 @@ Implementar los diferentes tipos de pruebas para las diferentes aplicaciones e i
 3. Worker de Cypress
 4. Dispatcher
 5. Worker de Mutode
-6. ADB
-7. Calabash
+6. Worker ADB
+7. Worker Calabash
 
 <br>**Software:** Máquina virtual de linux Ubuntu, con IDE de pruebas Cypress.</br>
 <br>**Recurso Humano:** 4 ingenieros de pruebas.</br>
