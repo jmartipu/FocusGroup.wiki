@@ -4,5 +4,5 @@ Usuario | Actividad
 ------------- | -------------
 AD|Workers para aplicaciones móviles
 JG|Worker de Mutode
-JMP|Ajustar el back de la aplicación por inconveniente con relaciones muchos a muchos
-JM|Ajustar el back de la aplicación por inconveniente con relaciones muchos a muchos
+JMP|Integración del nuevo back con lo creado en AWS
+JM|Integración del nuevo back con lo creado en AWS
